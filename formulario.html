@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Inscripción</title>
+</head>
+<body>
+    <nav> <a href="index.html">Inicio</a>
+        <a href="formulario.html">Inscripcion</a> 
+    </nav>
+    <main>
+    <h1>Formulario de Inscripción</h1>
+<section>
+<form action=" https://httpbin.org/post" method="post">
+    <input type ="text" placeholder="Indica tu Nombre" name="nombre"/>
+      <br/>
+
+      <input type = "text" placeholder="Indica tu Apellido" name="apellido"/>
+      <br/>  
+
+      <input type = "number" placeholder="Indica tu Edad" name="edad"/>
+        <br/>
+
+        <input type = "password" placeholder="Indica tu contraseña" name="contraseña"/>
+        <br/>
+
+        <h3>Hobbies:</h3>
+        <select name="hobbies">
+            <option value="lectura">Lectura</option>
+            <option value="deportes">Deportes</option>
+            <option value="música">Música</option>
+            <option value="viajar">Viajar</option>
+            <option value="cocina">Cocina</option>
+        </select>
+        <br/>
+        <h3>Habilidades:</h3>
+        <input type = "checkbox" name = "casilla" value = "hablar"/> Hablar con amigos
+        <input type = "checkbox" name = "casilla" value = "dibujar"/>dibujar
+        <input type = "checkbox" name = "casilla" value = "cantar"/>cantar
+        <input type = "checkbox" name = "casilla" value = "bailar"/>bailar
+        <br/>
+        <h3>Género:</h3>
+        <input type = "radio" name = "genero" value = "masculino"/>Masculino
+        <input type = "radio" name = "genero" value = "femenino"/>Femenino
+        <br/>
+        <h3>Comentarios:</h3>
+        <textarea name="comentarios" placeholder="Escribe tus comentarios aquí"></textarea>
+        
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+
+</form>
+</section>
+    </main> 
+</body>
+</html>
